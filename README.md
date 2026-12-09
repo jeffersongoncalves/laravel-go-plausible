@@ -2,6 +2,10 @@
 
 # Laravel Go Plausible
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-plausible?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-plausible/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-plausible/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-plausible/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-plausible?style=flat-square)](LICENSE.md)
+
 [Plausible Analytics script](https://plausible.io) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-plausible](https://github.com/jeffersongoncalves/laravel-plausible). The settings live in the same `settings` rows (group `plausible`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
